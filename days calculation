@@ -1,7 +1,7 @@
 #include<stdio.h>
 int main(){
-  int dd,mm,yyyy,total_sum=0;
-  scanf("%d %d %d,&dd,&mm,&yyyy);
+  int dd,mm,yyyy,totalsum=0;
+  scanf("%d %d %d",&dd,&mm,&yyyy);
   switch(mm-1){
     case 12:totalsum+=31;
     case 11:totalsum+=30;
